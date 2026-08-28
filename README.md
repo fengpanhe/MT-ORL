@@ -1,3 +1,5 @@
+
+
 # MT-ORL: Multi-Task Occlusion Relationship Learning
 
 Official implementation of paper "MT-ORL: Multi-Task Occlusion Relationship Learning" (ICCV 2021)
@@ -53,6 +55,7 @@ conda create -n mtorl python=3.7 -y
 conda activate mtorl
 conda install pytorch==1.8.0 torchvision==0.9.0 cudatoolkit=11.1 -c pytorch -c conda-forge
 conda install imageio h5py
+pip install addict
 
 # clone code
 git clone https://github.com/fengpanhe/MT-ORL
@@ -68,20 +71,20 @@ Unzip PIOD.zip and BSDSownership.zip to `./data/`, the file structure is as foll
 ```
 data
 ├── BSDSownership
-│   ├── Augmentation
-│   ├── BSDS300
-│   ├── testfg
-│   ├── test.lst
-│   ├── trainfg
-│   └── train.lst
+│   ├── Augmentation
+│   ├── BSDS300
+│   ├── testfg
+│   ├── test.lst
+│   ├── trainfg
+│   └── train.lst
 ├── PIOD
-│   ├── Aug_JPEGImages
-│   ├── Aug_PngEdgeLabel
-│   ├── Aug_PngOriLabel
-│   ├── Data
-│   ├── test_ids.lst
-│   ├── train_ids.lst
-│   └── val_doc_2010.txt
+│   ├── Aug_JPEGImages
+│   ├── Aug_PngEdgeLabel
+│   ├── Aug_PngOriLabel
+│   ├── Data
+│   ├── test_ids.lst
+│   ├── train_ids.lst
+│   └── val_doc_2010.txt
 ```
 
 ## Training
